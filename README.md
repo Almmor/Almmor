@@ -98,8 +98,8 @@ Sometimes I spend hours making a desktop pet cuter.
 
 <br>
 
-<a href="https://almmor.github.io/lin-evan-personal/">
-  <img src="https://img.shields.io/badge/🌐%20My%20Website-almmor.github.io%2Flin--evan--personal-blue?style=for-the-badge">
+<a href="https://almmor.github.io/">
+  <img src="https://img.shields.io/badge/🌐%20My%20Website-almmor.github.io-blue?style=for-the-badge">
 </a>
 
 </div>
